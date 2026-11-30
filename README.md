@@ -14,7 +14,7 @@ I'm Informatic Engineering student with a solid foundation in Linux and Windows 
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian,github,git" />
+    <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian" />
   </a>
 </p>
 
@@ -22,11 +22,11 @@ Love Linux!❤️🐧
 
 ---
 
-## Scripting Languages 🔍⛓️‍💥🧱🔒
+## Scripting Languages  and so on... 🔍⛓️‍💥🧱🔒
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,vscode,bash" />
+    <img src="https://skillicons.dev/icons?i=python,vscode,bash,git,github" />
   </a>
 </p>
 
