@@ -1,7 +1,7 @@
 ## Hi, Welcome 👋
 ## I'm Enzo Rivadeneira...📎
 
-I'm Informatic Engineering student with a solid, self-taught foundation in Linux and Windows system administration, networking, and troubleshooting. Previous experience in corporate environments focused on operational analysis, process control, and contingency management. I am seeking my first opportunity in IT to contribute my analytical mindset, first-principles approach, and strong foundation in infrastructure.
+I'm Informatic Engineering student with a solid foundation in Linux and Windows system administration, networking, and troubleshooting. Previous experience in corporate environments focused on operational analysis, process control, and contingency management. I am seeking my first opportunity in IT to contribute my analytical mindset, first-principles approach, and strong foundation in infrastructure.
 
 ---
 
